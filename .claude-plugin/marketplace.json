@@ -1,0 +1,18 @@
+{
+  "name": "paperclip-marketplace",
+  "description": "Paperclip: an agent-first CLI for biomedical and scientific papers",
+  "owner": {
+    "name": "GXL"
+  },
+  "plugins": [
+    {
+      "name": "paperclip",
+      "source": "./plugins/paperclip",
+      "description": "Search and read 8M+ full-text biomedical papers from PubMed Central, bioRxiv, medRxiv, and arXiv. Automatically installs the Paperclip CLI.",
+      "author": {
+        "name": "GXL"
+      },
+      "keywords": ["biomedical", "papers", "pubmed", "biorxiv", "medrxiv", "arxiv", "research", "science", "literature"]
+    }
+  ]
+}

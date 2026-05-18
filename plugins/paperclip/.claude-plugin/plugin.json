@@ -1,0 +1,22 @@
+{
+  "name": "paperclip",
+  "description": "Search and read 8M+ full-text biomedical papers from PubMed Central, bioRxiv, medRxiv, and arXiv. Automatically installs the Paperclip CLI so you can explore scientific literature without any manual setup.",
+  "version": "0.1.0",
+  "author": {
+    "name": "GXL",
+    "url": "https://gxl.ai"
+  },
+  "homepage": "https://paperclip.gxl.ai",
+  "repository": "https://github.com/GXL-ai/paperclip-claude-plugin",
+  "license": "MIT",
+  "keywords": ["biomedical", "papers", "pubmed", "biorxiv", "medrxiv", "arxiv", "research", "science", "literature"],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Paperclip API Key",
+      "description": "Your Paperclip API key. Get one at https://paperclip.gxl.ai/keys",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}
