@@ -12,7 +12,16 @@
       "author": {
         "name": "GXL"
       },
-      "keywords": ["biomedical", "papers", "pubmed", "biorxiv", "medrxiv", "arxiv", "research", "science", "literature"]
+      "keywords": ["biomedical", "papers", "pubmed", "biorxiv", "medrxiv", "arxiv", "research", "science", "literature"],
+      "userConfig": {
+        "api_key": {
+          "type": "string",
+          "title": "Paperclip API Key",
+          "description": "Your Paperclip API key. Get one at https://paperclip.gxl.ai/keys",
+          "sensitive": true,
+          "required": true
+        }
+      }
     }
   ]
 }
